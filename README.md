@@ -66,11 +66,5 @@ Backend em **Node.js + Express + TypeScript**, banco **PostgreSQL (Supabase)**, 
 
 ---
 
-## 💡 Filosofia
-
-> _"Código bom é aquele que você entende daqui a seis meses."_
-
----
-
 ⭐ Se curtir algum projeto, deixe uma estrela no repositório  
 🤝 Aberto a colaborações, estágios e boas ideias
