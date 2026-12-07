@@ -60,11 +60,9 @@ Backend em **Node.js + Express + TypeScript**, banco **PostgreSQL (Supabase)**, 
 ## 📊 Estatísticas do GitHub
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=luiz9087&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luiz9087&layout=compact&theme=tokyonight" />
+  <img height="170" src="./profile/stats.svg" />
+  <img height="170" src="./profile/top-langs.svg" />
 </p>
-
----
 
 ⭐ Se curtir algum projeto, deixe uma estrela no repositório  
 🤝 Aberto a colaborações, estágios e boas ideias
