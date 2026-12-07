@@ -64,5 +64,4 @@ Backend em **Node.js + Express + TypeScript**, banco **PostgreSQL (Supabase)**, 
   <img height="170" src="./profile/top-langs.svg" />
 </p>
 
-⭐ Se curtir algum projeto, deixe uma estrela no repositório  
 🤝 Aberto a colaborações, estágios e boas ideias
