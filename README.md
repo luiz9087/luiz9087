@@ -4,8 +4,24 @@
 🔎 **Em busca de estágio em desenvolvimento de software**  
 📍 Belém do Pará, Brasil
 
-Concluí o ensino médio técnico em Informática no CEFET-MG e agora quero colocar tudo em prática em um time de verdade, com foco em **aplicativos mobile**, **APIs** e **boas práticas de arquitetura**.  
+Concluí o ensino médio técnico em Informática no CEFET-MG e agora quero colocar tudo em prática em um time de verdade, Concluí o ensino médio técnico em Informática no CEFET-MG e agora quero colocar tudo em prática em um time de verdade, trabalhando com **desenvolvimento de software** em diferentes frentes, de **mobile** e **web** a **APIs** e **bancos de dados**.
 Gosto de aprender na prática, errar, consertar e entender o porquê de cada coisa funcionar.
+
+---
+
+## 🌐 Onde me encontrar
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/luiz-gustavo-guedes-barbosa-307244323/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:luiz07.guga@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/luiz9087">
+    <img src="https://img.shields.io/badge/GitHub-luiz9087-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
